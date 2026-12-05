@@ -12,13 +12,12 @@ const Hero: React.FC<HeroProps> = ({ onOpenModal }) => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?q=80&w=1920&auto=format&fit=crop" 
-          alt="Cultures agricoles et serres protégées par toile de paillage" 
-          className="w-full h-full object-cover"
+          src="https://res.cloudinary.com/diptsoc4h/image/upload/v1796470517/couvre_sol_esnyrb.jpg" 
+          alt="Toile de paillage tissée quadrillée installée dans un potager et jardin paysager" 
+          className="w-full h-full object-cover object-[38%_75%] md:object-[center_68%]"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-emerald-950/95 via-slate-950/85 to-slate-900/70 mix-blend-multiply" />
-        {/* Subtle grid pattern overlay reminiscent of woven geotextile */}
-        <div className="absolute inset-0 bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:24px_24px] opacity-10" />
+        <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-emerald-950/65 to-slate-950/75 md:bg-gradient-to-r md:from-emerald-950/85 md:via-slate-950/60 md:to-slate-950/20" />
+        <div className="hidden md:block absolute inset-0 bg-gradient-to-b from-slate-950/55 via-transparent to-slate-950/45" />
       </div>
 
       <div className="container mx-auto px-4 z-10 text-center md:text-left my-auto">
