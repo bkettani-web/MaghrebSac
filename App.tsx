@@ -12,6 +12,7 @@ import FAQ from './components/FAQ';
 import FinalCTA from './components/FinalCTA';
 import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
+import { LanguageProvider } from './i18n/LanguageContext';
 
 const App: React.FC = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -29,30 +30,32 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="bg-white min-h-screen text-slate-800 font-sans selection:bg-emerald-100 selection:text-emerald-900">
-      <Header onOpenModal={() => openModal()} />
-      
-      <main>
-        <Hero onOpenModal={() => openModal()} />
-        <WhySolar />
-        <Services />
-        <Process />
-        <Subventions />
-        <Gallery />
-        <Testimonials />
-        <Pricing onOpenModal={openModal} />
-        <FAQ />
-        <FinalCTA onOpenModal={() => openModal()} />
-      </main>
+    <LanguageProvider>
+      <div className="bg-white min-h-screen text-slate-800 font-sans selection:bg-emerald-100 selection:text-emerald-900">
+        <Header onOpenModal={openModal} />
 
-      <Footer />
-      
-      <ContactModal 
-        isOpen={isModalOpen} 
-        onClose={closeModal} 
-        selectedOffer={selectedOffer}
-      />
-    </div>
+        <main>
+          <Hero onOpenModal={openModal} />
+          <WhySolar />
+          <Services />
+          <Process />
+          <Subventions />
+          <Gallery />
+          <Testimonials />
+          <Pricing onOpenModal={openModal} />
+          <FAQ />
+          <FinalCTA onOpenModal={openModal} />
+        </main>
+
+        <Footer />
+
+        <ContactModal
+          isOpen={isModalOpen}
+          onClose={closeModal}
+          selectedOffer={selectedOffer}
+        />
+      </div>
+    </LanguageProvider>
   );
 };
 
